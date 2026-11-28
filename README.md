@@ -93,7 +93,7 @@ flowchart LR
 | Stash | [https://raw.githubusercontent.com/KingShawone/wloc/refs/heads/main/modules/wloc.stoverride](https://raw.githubusercontent.com/KingShawone/wloc/refs/heads/main/modules/wloc.stoverride) |
 | Shadowrocket | [https://raw.githubusercontent.com/KingShawone/wloc/refs/heads/main/modules/wloc.module](https://raw.githubusercontent.com/KingShawone/wloc/refs/heads/main/modules/wloc.module) |
 
-选点页面：[https://wloc.xepesw.workers.dev/](https://wloc.xepesw.workers.dev/)。
+选点页面：[https://wloc-spoofer.kingshaw.workers.dev/](https://wloc-spoofer.kingshaw.workers.dev/)。
 
 [浏览源码](https://github.com/KingShawone/wloc) · [部署到 Cloudflare Workers](https://deploy.workers.cloudflare.com/?url=https://github.com/KingShawone/wloc/tree/main/worker)
 <!-- subscriptions:end -->
@@ -229,7 +229,7 @@ Certificate
 “WLOC设置位置 xepes0”基于原作者版本，当前解析服务为：
 
 ```text
-https://wloc.xepesw.workers.dev/api/parse
+https://wloc-spoofer.kingshaw.workers.dev/api/parse
 ```
 
 维护者已对当前快捷指令的 `/api/parse?format=json` 解析链路进行过真机测试。**这只表示快捷指令解析链路可工作，不代表 iOS 27 正式版支持传统 WLOC。**
@@ -240,7 +240,7 @@ https://wloc.xepesw.workers.dev/api/parse
 
 打开：
 
-**https://wloc.xepesw.workers.dev/**
+**https://wloc-spoofer.kingshaw.workers.dev/**
 
 可以在地图上选点、搜索地点、输入经纬度或粘贴地图分享链接。
 
@@ -471,7 +471,7 @@ latitude
 当前解析接口使用：
 
 ```text
-https://wloc.xepesw.workers.dev/api/parse?format=json&u=...
+https://wloc-spoofer.kingshaw.workers.dev/api/parse?format=json&u=...
 ```
 
 如果仍在使用旧快捷指令，请改用 README 当前提供的版本。
@@ -488,7 +488,7 @@ https://gs-loc.apple.com/wloc-settings/save
 
 先重新打开 README 当前提供的 iCloud 快捷指令链接。如果 iCloud 分享服务暂时异常，也可以直接使用网页选点：
 
-**https://wloc.xepesw.workers.dev/**
+**https://wloc-spoofer.kingshaw.workers.dev/**
 
 ### 网页显示保存成功，但地图位置不变
 
